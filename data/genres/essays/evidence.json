@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T19:47:18.627Z",
+ "generated_at": "2026-12-07T20:13:43.502Z",
  "genre": "essays",
  "seed": 20260916,
  "per_cell": 5,
@@ -46,13 +46,6 @@
    "texts": 3863,
    "words": 883046,
    "we_per1000": 1.8096452506437943
-  },
-  "hc3-gpt35": {
-   "label": "GPT-3.5 answering questions (HC3, a different genre)",
-   "publishable": false,
-   "texts": 4000,
-   "words": 740914,
-   "we_per1000": 1.6749582272706414
   }
  },
  "markers": {
@@ -708,26 +701,6 @@
        "link": "https://english.stackexchange.com/a/597964"
       }
      ]
-    },
-    "hc3-gpt35": {
-     "occurrences": 1,
-     "forms": [
-      [
-       "furthermore",
-       1
-      ]
-     ],
-     "before": [
-      [
-       "problems",
-       1
-      ]
-     ],
-     "examples": [
-      {
-       "id": "hc3:300:315"
-      }
-     ]
     }
    }
   },
@@ -984,38 +957,6 @@
        "link": "https://writing.stackexchange.com/a/63363"
       }
      ]
-    },
-    "hc3-gpt35": {
-     "occurrences": 6,
-     "forms": [
-      [
-       "crucial",
-       6
-      ]
-     ],
-     "before": [
-      [
-       "a",
-       6
-      ]
-     ],
-     "examples": [
-      {
-       "id": "hc3:500:539"
-      },
-      {
-       "id": "hc3:700:722"
-      },
-      {
-       "id": "hc3:3200:3246"
-      },
-      {
-       "id": "hc3:2500:2539"
-      },
-      {
-       "id": "hc3:1300:1380"
-      }
-     ]
     }
    }
   },
@@ -1185,26 +1126,6 @@
       {
        "id": "writing:62003",
        "link": "https://writing.stackexchange.com/a/62003"
-      }
-     ]
-    },
-    "hc3-gpt35": {
-     "occurrences": 1,
-     "forms": [
-      [
-       "realm",
-       1
-      ]
-     ],
-     "before": [
-      [
-       "another",
-       1
-      ]
-     ],
-     "examples": [
-      {
-       "id": "hc3:2300:2290"
       }
      ]
     }
@@ -1431,43 +1352,6 @@
        "link": "https://academia.stackexchange.com/a/189769"
       }
      ]
-    },
-    "hc3-gpt35": {
-     "occurrences": 5,
-     "forms": [
-      [
-       "showcase",
-       4
-      ],
-      [
-       "showcasing",
-       1
-      ]
-     ],
-     "before": [
-      [
-       "to",
-       4
-      ],
-      [
-       "of",
-       1
-      ]
-     ],
-     "examples": [
-      {
-       "id": "hc3:1100:1130"
-      },
-      {
-       "id": "hc3:3600:3647"
-      },
-      {
-       "id": "hc3:1600:1660"
-      },
-      {
-       "id": "hc3:2200:2275"
-      }
-     ]
     }
    }
   },
@@ -1647,40 +1531,6 @@
       {
        "id": "academia:189132",
        "link": "https://academia.stackexchange.com/a/189132"
-      }
-     ]
-    },
-    "hc3-gpt35": {
-     "occurrences": 3,
-     "forms": [
-      [
-       "leverage",
-       2
-      ],
-      [
-       "leveraging",
-       1
-      ]
-     ],
-     "before": [
-      [
-       "and",
-       2
-      ],
-      [
-       "by",
-       1
-      ]
-     ],
-     "examples": [
-      {
-       "id": "hc3:400:480"
-      },
-      {
-       "id": "hc3:3900:3873"
-      },
-      {
-       "id": "hc3:3700:3759"
       }
      ]
     }
@@ -1894,94 +1744,6 @@
        "link": "https://english.stackexchange.com/a/598348"
       }
      ]
-    },
-    "hc3-gpt35": {
-     "occurrences": 485,
-     "forms": [
-      [
-       "it's important to note",
-       250
-      ],
-      [
-       "it is important to note",
-       99
-      ],
-      [
-       "it's also important to note",
-       44
-      ],
-      [
-       "it's also worth noting",
-       36
-      ],
-      [
-       "it is also important to note",
-       19
-      ],
-      [
-       "it's worth noting",
-       18
-      ],
-      [
-       "it is also worth noting",
-       14
-      ],
-      [
-       "it is worth noting",
-       5
-      ]
-     ],
-     "before": [
-      [
-       "however",
-       92
-      ],
-      [
-       "finally",
-       14
-      ],
-      [
-       "it",
-       8
-      ],
-      [
-       "but",
-       5
-      ],
-      [
-       "community",
-       5
-      ],
-      [
-       "people",
-       5
-      ],
-      [
-       "them",
-       5
-      ],
-      [
-       "economy",
-       3
-      ]
-     ],
-     "examples": [
-      {
-       "id": "hc3:3700:3733"
-      },
-      {
-       "id": "hc3:3900:3944"
-      },
-      {
-       "id": "hc3:1000:1080"
-      },
-      {
-       "id": "hc3:300:348"
-      },
-      {
-       "id": "hc3:500:530"
-      }
-     ]
     }
    }
   },
@@ -2176,26 +1938,6 @@
       {
        "id": "writing:63574",
        "link": "https://writing.stackexchange.com/a/63574"
-      }
-     ]
-    },
-    "hc3-gpt35": {
-     "occurrences": 1,
-     "forms": [
-      [
-       "in today's",
-       1
-      ]
-     ],
-     "before": [
-      [
-       "important",
-       1
-      ]
-     ],
-     "examples": [
-      {
-       "id": "hc3:2100:2098"
       }
      ]
     }
@@ -2465,61 +2207,6 @@
       {
        "id": "academia:190557",
        "link": "https://academia.stackexchange.com/a/190557"
-      }
-     ]
-    },
-    "hc3-gpt35": {
-     "occurrences": 13,
-     "forms": [],
-     "before": [
-      [
-       "is",
-       5
-      ],
-      [
-       "harmful",
-       1
-      ],
-      [
-       "including",
-       1
-      ],
-      [
-       "jobs",
-       1
-      ],
-      [
-       "must",
-       1
-      ],
-      [
-       "protect",
-       1
-      ],
-      [
-       "was",
-       1
-      ],
-      [
-       "would",
-       1
-      ]
-     ],
-     "examples": [
-      {
-       "id": "hc3:700:700"
-      },
-      {
-       "id": "hc3:3900:3882"
-      },
-      {
-       "id": "hc3:1100:1158"
-      },
-      {
-       "id": "hc3:200:233"
-      },
-      {
-       "id": "hc3:800:871"
       }
      ]
     }
@@ -2921,28 +2608,6 @@
        "link": "https://academia.stackexchange.com/a/189587"
       }
      ]
-    },
-    "hc3-gpt35": {
-     "occurrences": 2,
-     "forms": [],
-     "before": [
-      [
-       "shot",
-       1
-      ],
-      [
-       "sky",
-       1
-      ]
-     ],
-     "examples": [
-      {
-       "id": "hc3:3100:3114"
-      },
-      {
-       "id": "hc3:3100:3129"
-      }
-     ]
     }
    }
   },
@@ -3046,26 +2711,6 @@
       {
        "id": "writing:62716",
        "link": "https://writing.stackexchange.com/a/62716"
-      }
-     ]
-    },
-    "hc3-gpt35": {
-     "occurrences": 1,
-     "forms": [
-      [
-       "dive into",
-       1
-      ]
-     ],
-     "before": [
-      [
-       "you",
-       1
-      ]
-     ],
-     "examples": [
-      {
-       "id": "hc3:600:654"
       }
      ]
     }
@@ -3422,82 +3067,6 @@
        "link": "https://academia.stackexchange.com/a/188988"
       }
      ]
-    },
-    "hc3-gpt35": {
-     "occurrences": 185,
-     "forms": [
-      [
-       "in summary",
-       88
-      ],
-      [
-       "to sum it up",
-       60
-      ],
-      [
-       "to summarize",
-       27
-      ],
-      [
-       "to sum up",
-       8
-      ],
-      [
-       "in conclusion",
-       2
-      ]
-     ],
-     "before": [
-      [
-       "so",
-       109
-      ],
-      [
-       "control",
-       2
-      ],
-      [
-       "them",
-       2
-      ],
-      [
-       "alphabet",
-       1
-      ],
-      [
-       "ancestry",
-       1
-      ],
-      [
-       "assassination",
-       1
-      ],
-      [
-       "atmosphere",
-       1
-      ],
-      [
-       "behaviors",
-       1
-      ]
-     ],
-     "examples": [
-      {
-       "id": "hc3:100:136"
-      },
-      {
-       "id": "hc3:2900:2886"
-      },
-      {
-       "id": "hc3:3100:3145"
-      },
-      {
-       "id": "hc3:300:336"
-      },
-      {
-       "id": "hc3:3200:3208"
-      }
-     ]
     }
    }
   },
@@ -3805,82 +3374,6 @@
       {
        "id": "academia:190206",
        "link": "https://academia.stackexchange.com/a/190206"
-      }
-     ]
-    },
-    "hc3-gpt35": {
-     "occurrences": 85,
-     "forms": [
-      [
-       "-",
-       53
-      ],
-      [
-       "–",
-       23
-      ],
-      [
-       "—",
-       7
-      ],
-      [
-       "--",
-       1
-      ],
-      [
-       "---",
-       1
-      ]
-     ],
-     "before": [
-      [
-       "feedback",
-       7
-      ],
-      [
-       "device",
-       2
-      ],
-      [
-       "does",
-       2
-      ],
-      [
-       "fast",
-       2
-      ],
-      [
-       "finger",
-       2
-      ],
-      [
-       "similar",
-       2
-      ],
-      [
-       "things",
-       2
-      ],
-      [
-       "though",
-       2
-      ]
-     ],
-     "examples": [
-      {
-       "id": "hc3:2800:2804"
-      },
-      {
-       "id": "hc3:1100:1130"
-      },
-      {
-       "id": "hc3:800:818"
-      },
-      {
-       "id": "hc3:300:319"
-      },
-      {
-       "id": "hc3:1400:1419"
       }
      ]
     }
@@ -4340,61 +3833,6 @@
       {
        "id": "writing:61722",
        "link": "https://writing.stackexchange.com/a/61722"
-      }
-     ]
-    },
-    "hc3-gpt35": {
-     "occurrences": 2301,
-     "forms": [],
-     "before": [
-      [
-       "as",
-       186
-      ],
-      [
-       "of",
-       161
-      ],
-      [
-       "the",
-       141
-      ],
-      [
-       "like",
-       126
-      ],
-      [
-       "including",
-       80
-      ],
-      [
-       "to",
-       66
-      ],
-      [
-       "a",
-       51
-      ],
-      [
-       "in",
-       50
-      ]
-     ],
-     "examples": [
-      {
-       "id": "hc3:3700:3703"
-      },
-      {
-       "id": "hc3:3800:3819"
-      },
-      {
-       "id": "hc3:2300:2295"
-      },
-      {
-       "id": "hc3:3500:3537"
-      },
-      {
-       "id": "hc3:2900:2957"
       }
      ]
     }
