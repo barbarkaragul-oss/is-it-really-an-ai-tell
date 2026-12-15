@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T20:13:09.159Z",
+ "generated_at": "2026-12-15T02:48:44.818Z",
  "genre": "abstracts",
  "rules": {
   "order": "Each text is counted under the first check that drops it: dated, then language, then truncated, then meta, then remembered.",

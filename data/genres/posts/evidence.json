@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T20:13:41.948Z",
+ "generated_at": "2026-12-15T02:49:05.707Z",
  "genre": "posts",
  "seed": 20260916,
  "per_cell": 5,
@@ -50,9 +50,9 @@
   "careful-human": {
    "label": "careful writing: edited Q&A answers from the same period (Stack Exchange)",
    "publishable": false,
-   "texts": 3863,
-   "words": 883046,
-   "we_per1000": 1.8096452506437943
+   "texts": 3861,
+   "words": 882698,
+   "we_per1000": 1.8092258054283572
   }
  },
  "markers": {
@@ -5086,11 +5086,11 @@
      ]
     },
     "careful-human": {
-     "occurrences": 1716,
+     "occurrences": 1715,
      "forms": [
       [
        "-",
-       826
+       825
       ],
       [
        "—",
@@ -5145,24 +5145,24 @@
      ],
      "examples": [
       {
-       "id": "writing:62373",
-       "link": "https://writing.stackexchange.com/a/62373"
+       "id": "english:594928",
+       "link": "https://english.stackexchange.com/a/594928"
       },
       {
-       "id": "writing:62040",
-       "link": "https://writing.stackexchange.com/a/62040"
+       "id": "english:595341",
+       "link": "https://english.stackexchange.com/a/595341"
       },
       {
-       "id": "academia:189821",
-       "link": "https://academia.stackexchange.com/a/189821"
+       "id": "writing:62923",
+       "link": "https://writing.stackexchange.com/a/62923"
       },
       {
-       "id": "writing:63073",
-       "link": "https://writing.stackexchange.com/a/63073"
+       "id": "english:596727",
+       "link": "https://english.stackexchange.com/a/596727"
       },
       {
-       "id": "academia:190206",
-       "link": "https://academia.stackexchange.com/a/190206"
+       "id": "writing:62463",
+       "link": "https://writing.stackexchange.com/a/62463"
       }
      ]
     }
@@ -5659,7 +5659,7 @@
      ]
     },
     "careful-human": {
-     "occurrences": 1369,
+     "occurrences": 1364,
      "forms": [],
      "before": [
       [
@@ -5697,24 +5697,24 @@
      ],
      "examples": [
       {
-       "id": "academia:190970",
-       "link": "https://academia.stackexchange.com/a/190970"
+       "id": "english:597636",
+       "link": "https://english.stackexchange.com/a/597636"
       },
       {
-       "id": "academia:188429",
-       "link": "https://academia.stackexchange.com/a/188429"
+       "id": "writing:61735",
+       "link": "https://writing.stackexchange.com/a/61735"
       },
       {
-       "id": "english:593559",
-       "link": "https://english.stackexchange.com/a/593559"
+       "id": "writing:61757",
+       "link": "https://writing.stackexchange.com/a/61757"
       },
       {
-       "id": "writing:62134",
-       "link": "https://writing.stackexchange.com/a/62134"
+       "id": "writing:61793",
+       "link": "https://writing.stackexchange.com/a/61793"
       },
       {
-       "id": "writing:61722",
-       "link": "https://writing.stackexchange.com/a/61722"
+       "id": "academia:189707",
+       "link": "https://academia.stackexchange.com/a/189707"
       }
      ]
     }
